@@ -13,12 +13,12 @@
 Веб-приложение для небольшого розничного бизнеса: каталог, склад, закупки, продажи, возвраты, ревизии, расходы, аналитика и офлайн-синхронизация. На смартфоне — отдельная нижняя навигация, адаптивные формы и PWA с поддерживаемыми сценариями без интернета. Развёрнуто на собственном физическом Ubuntu-сервере с приватным сетевым доступом.
 
 <p align="center">
-  <a href="projects/obuvmen/README.md"><img src="assets/real/dashboard-dark.webp" width="730" alt="Рабочая главная страница ОбувьМэн версии 1.1.36"></a>
+  <a href="projects/obuvmen/README.md"><img src="projects/obuvmen/assets/real/dashboard-dark.webp" width="730" alt="Рабочая главная страница ОбувьМэн версии 1.1.36"></a>
 </p>
 
 <p align="center"><em>Снимок рабочего приложения v1.1.36 от 10 ноября 2026 года; коммерческие показатели и данные доступа скрыты.</em></p>
 
-[**Описание проекта**](projects/obuvmen/README.md) · [Реальные скриншоты](projects/obuvmen/README.md#как-выглядит-приложение) · [Инструкция пользователя](docs/user-guide.md) · [Интерфейс](docs/interface.md) · [Мобильная версия](docs/interface.md#7-смартфон-и-офлайн) · [Архитектура](docs/engineering.md) · [Сервер и сеть](docs/infrastructure.md)
+[**Описание проекта**](projects/obuvmen/README.md) · [Реальные скриншоты](projects/obuvmen/README.md#как-выглядит-приложение) · [Инструкция пользователя](projects/obuvmen/docs/user-guide.md) · [Интерфейс](projects/obuvmen/docs/interface.md) · [Мобильная версия](projects/obuvmen/docs/interface.md#7-смартфон-и-офлайн) · [Архитектура](projects/obuvmen/docs/engineering.md) · [Сервер и сеть](projects/obuvmen/docs/infrastructure.md)
 
 ## Reicho Modes
 
