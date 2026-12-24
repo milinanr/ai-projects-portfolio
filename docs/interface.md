@@ -49,4 +49,4 @@
   <img src="../assets/offline.jpg" width="300" alt="Офлайн-оформление продажи">
 </p>
 
-[Вернуться к описанию проекта](../README.md)
+[Вернуться к описанию проекта](../projects/obuvmen/README.md)
